@@ -1,0 +1,11 @@
+.container{
+    padding-top: 30px;
+    
+    padding-left: 500px;
+}
+.container .content .box{
+    display: flex;
+    border: solid 1px black;
+    width: 180px;
+
+}

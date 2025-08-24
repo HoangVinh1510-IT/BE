@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Bytesized&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Finger+Paint&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --color-one:#103178;
+    --color-two:#103185;
+    --color-text:#7C8AA6;
+    --color-three:#FFC800;
+    --color-background:#F1F2F6;
+
+    --font-1:"Finger Paint", sans-serif;
+}
+*{
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+    color: var(--color-one);
+}
+a:hover{
+    text-decoration: none;
+    color: var(--color-text);
+}
+.container{
+    width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    /* margin left: right: dùng để căn giữa */
+}

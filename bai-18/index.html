@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let herf = window.location.href;
+        // setTimeout(()=>{
+        //     console.log(herf);
+        // },5000);
+
+    </script>
+    <script>
+        // let screenWidth = window.screen.width;
+        // let screenHight = window.screen.height;
+
+        // setTimeout(()=> {
+        //     console.log(screenWidth);
+        //     console.log(screenHight);
+        // }, 5000)
+    </script>
+
+    <button onclick="login()">Đăng nhập</button>
+    <script>
+
+        function setCookie(name, value, day){
+            var d = new Date();
+            d.setTime(d.getTime() + (exday *24 * 60 * 60*1000));
+            var exprires ="exprires=" + d.toUTCString();
+            document.cookie = name +"="+value+";"+exprires;
+        }
+
+        function login(){
+            if(true){
+                // document.cookie = 'token=fhbgjhfdbghjbfdghj;expires=expires=Thu, 01 Jan 2026 00:00:00 UTC';
+                // document.cookie = 'email=vinh1213@gmail.com';
+                // document.cookie = 'fullName=Hoàng Đình Vinh';
+
+                setCookie("token","fhbgjhfdbghjbfdghj",1);
+                setCookie("email","vinh1213@gmail.com",1);
+                setCookie("fullName","Hoàng Đình Vinh",1);
+            }
+        }
+        let allCookie =document.cookie;
+        console.log(allCookie);
+    </script>
+</body>
+</html>

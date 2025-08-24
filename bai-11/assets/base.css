@@ -1,0 +1,51 @@
+/* base dùng để cố định màu và font chữ(font-family)... */
+@import url('https://fonts.googleapis.com/css2?family=Bytesized&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --color-one:#FF8484;
+    --color-two:#F7D9C4;
+    --color-text:#232323;
+    --bg1:#DCE8EB;
+    --bg2:#EFEFEF;
+
+    --font:'DN Sans', sans-serif;
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family:var(--font);
+    color: var(--color-text);
+}
+
+a{
+    text-decoration: none;
+}
+.container{
+    width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    /* margin left: right: dùng để căn giữa */
+}
+@media (max-width: 992px){
+    .container{
+        max-width: 720px;
+
+    }
+}
+@media (max-width: 768px){
+    .container{
+        max-width: 540px;
+
+    }
+}
+
+@media (max-width: 576px){
+    .container{
+        max-width: 100%;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+

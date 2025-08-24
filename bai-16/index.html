@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+
+        // var mag= [1,2,3,4,5,6,7,8,9,10];
+        // function tinhTongSoChan(array){
+        //     let tong =0;
+        //     for (const item of array) {
+        //         if(item %2 ==0){
+        //             tong +=item;
+        //         }
+        //     }
+        //     return tong;
+        // }
+        // let ketQua = tinhTongSoChan(mag);
+        // console.log(ketQua);
+        // function tinhBieuThuc(n){
+        //     let ketQua=0;
+        //     for(let i=1; i<=n; i++){
+        //         ketQua +=i/n;
+        //     }
+        //     return ketQua;
+        // }
+        // let n;
+        // do {
+        //     n = prompt("Nhap n");
+        //     n = parseInt(n);
+        //     if(n<=0){
+        //         console.log("vui long nhap so lon hon 0");
+        //     }else{
+        //         let ketQua=tinhBieuThuc(n);
+        //         console.log(ketQua);
+        //     }
+            
+        // } while (n <=0);
+
+    </script>
+    <script>
+        // let a=10;
+        // try {
+        //     console.log(a);
+        // } catch (error) {
+        //     console.log(error);
+        // }finally{
+        //     console.log("Luon chay vao day");
+        // }
+    </script>
+    <script>
+        // let infoUser={
+        //     fullName:"Đình Vinh", email:"vinh@gmail.com"
+        // };
+        // infoUser.phone ="123456789";
+        // infoUser["dia-chi"]="só 123, đường acv";
+        // console.log(infoUser);
+        // console.log(infoUser["dia-chi"]);
+    </script>
+    <script>
+        // array
+        // let numers=[1,2,3,4,5,6,7,8,9,10];
+
+        // let tong=0;
+
+        // numers.forEach(function(item, index,array){
+        //     console.log(item,index,array);
+        //     tong +=item;
+        //     numers[index]=20;
+        // });
+        // console.log(tong);
+        // console.log(numers);
+    </script>
+    <script>
+        const monHoc = [
+            {
+            ten:"toán", 
+            diem:9.2
+            },
+            {
+            ten:"Lý", 
+            diem:9.2
+            },
+            {
+            ten:"hóa", 
+            diem:6
+            },
+            {
+            ten:"Tin", 
+            diem:9.2
+            },
+        ];
+
+        let danhSachMoi = monHoc.map(item =>{
+            let hocLuc ="";
+            if(item.diem>=8){
+                hocLuc = "Giỏi";
+            }else if(item.diem<8 && item.diem >=6.5){
+                hocLuc = "Khá";
+            }else{
+                hocLuc = "Trung bình";
+            }
+            return{
+                ten: item.ten,
+                hocLuc:hocLuc
+            }
+        });
+
+        console.log(monHoc);
+        console.log(danhSachMoi);
+    </script>
+</body>
+</html>

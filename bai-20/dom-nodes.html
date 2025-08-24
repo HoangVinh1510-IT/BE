@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <div id="ads"></div>
+    <script>
+        const div = document.createElement("div");
+        div.innerHTML = "Quảng cáo...";
+        console.log(div);
+
+        setInterval(() => {
+            const divAds = document.querySelector("#ads");
+        divAds.appendChild(div);
+        }, 3000);
+    </script> -->
+    <ul id="menu">
+        <li>Item1</li>
+        <li>Item2</li>
+        <li>Item3</li>
+    </ul>
+    <button id="buttonAdd">thêm mới</button>
+    <script>
+        const menu = document.querySelector("#menu");
+        const buttonAdd = document.querySelector("#buttonAdd");
+
+
+
+        buttonAdd.onclick = function(){
+
+            const firstElement = menu.firstElementChild;
+
+        const newItem = document.createElement("li");
+        newItem.innerHTML = "Item mới";  
+            // menu.appendChild(newItem);
+            menu.insertBefore(newItem, firstElement);
+        }
+
+        const listItem = menu.querySelectorAll("li");
+
+        listItem.forEach(item =>{
+            item.onclick = function(){
+                const newItem = document.createElement("li");
+                newItem.innerHTML="Item mới";
+
+                menu.replaceChild(newItem, item);
+            }
+        })
+    </script>
+    <select name="color" id="colors">
+        <option value="yellow">màu vàng</option>
+        <option value="orange">màu cam</option>
+        <option value="green">màu lục</option>
+    </select>
+    <input type="checkbox" id="cau1" name="cauhoi1" value="a">
+    <label for="cau1">chữ nhật</label>
+    <input type="checkbox" id="cau1" name="cauhoi1" value="a">
+    <label>chữ nhật</label>
+</body>
+</html>

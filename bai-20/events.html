@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styte.css">
+</head>
+<body>
+        <!-- <script>
+
+        window.onload = function(){
+            const menu = document.querySelector("#menu");
+        console.log(menu);
+        };
+    </script>
+
+    <ul id="menu">
+        <li>mục 1</li>
+        <li>mục 2</li>
+        <li>mục 3</li>
+    </ul>
+
+    <input type="text" id="inputName" placeholder="Nhập họ tên">
+    <script>
+        const inputName = document.querySelector("#inputName");
+        inputName.onblur = function(){
+            inputName.value = inputName.value.toUpperCase();
+            inputName.classList.remove("focus");
+        }
+        inputName.onfocus = function(){
+            inputName.classList.add("focus");
+        }
+    </script> -->
+    <!-- <div class="menu show" id="menu">
+        <button class="innerCloss" id="buttonCloss">Đóng</button>
+        <ul>
+            <li>mục 1</li>
+            <li>mục 2</li>
+            <li>mục 3</li>
+        </ul>
+         
+        <button class="button" id="buttonMenu">
+            Menu
+        </button>
+    </div>
+
+    <script>
+        const buttonMenu = document.querySelector("#buttonMenu");
+        const buttonCloss = document.querySelector("#buttonCloss");
+        const menu = document.querySelector("#menu");
+
+        buttonMenu.onclick= function(){
+            menu.classList.add("show");
+        };
+        buttonMenu.onclick= function(){
+            menu.classList.remove("show");
+        };
+    </script> -->
+    <button id="button">Button</button>
+    <script>
+        function hamMot(){
+            console.log("Việc 1");
+        }
+        function hamHai(){
+            console.log("Việc 2");
+        }
+
+
+        const button = document.querySelector("#button");
+
+        button.addEventListener("click", hamMot);
+        button.addEventListener("click", hamHai);
+
+        setTimeout(()=>{
+            button.removeEventListener("click", hamHai);
+        }, 5000);
+
+    </script>
+</body>
+</html>
